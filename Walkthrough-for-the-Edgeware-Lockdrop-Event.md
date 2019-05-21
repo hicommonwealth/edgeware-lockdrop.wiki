@@ -11,11 +11,14 @@ To give an overview, we begin by using the Rust programming language & the Subke
 Let's first create a mnemonic and keypair using the secure method described below.
 
 ## Creating an Edgeware Keypair
-A crucial part of the Edgeware Lockdrop is having Edgeware keys to lock or signal with. Therefore, we will first describe how to create an Edgeware keypair in one of two different options.
+A crucial part of the Edgeware Lockdrop is having Edgeware keys to lock or signal with. Therefore, we will first describe how to create an Edgeware keypair in one of two different options:
 
-- Rust and the Subkey Program
-- The Polkadot UI
+- The Polkadot UI (User-friendly)
+ - OR -
+- Rust and the Subkey Program (Rrquires using a command line interface (CLI)
 
+### Creating a keypair using the Polkadot UI
+If using a command line interface (CLI) is not your thing, then you can use the  [Polkadot UI](https://polkadot.js.org/apps/#/accounts/create) to generate a keypair. As always, save your keypair file in a secure place.
 
 ### Using Subkey to Create a Keypair
  This process requires the Rust programming language and Cargo, the Rust package manager. Take this time to ensure you have both of these installed, if not, [install Rust and Cargo.](https://doc.rust-lang.org/cargo/getting-started/installation.html)
@@ -39,21 +42,25 @@ Phrase `easy real wisdom valley box century leisure bounce coconut option mushro
 Store your mnemonic somewhere secure, or you may lose access to your tokens.
 
 We will use the following public address _as an example _ to participate in the Edgeware Lockdrop. (USE THE ONE YOU GENERATE!):
+
 `5FnHAc3WEXdkkiFPciTvWnRNh5VBCaeGP8wdbtBtVM7iA4bL `
 
-### CREATING AN EDGEWARE KEYPAIR USING THE POLKADOT UI
-If using a command line interface (CLI) is not your thing, then you can use the  [Polkadot Ui](https://polkadot.js.org/apps/#/accounts/create) to generate a keypair. As always, save your keypair file in a secure place.
 
-Create your LUC, Lockdrop User Contract
+***
+
+## Create your LUC, Lockdrop User Contract
 The following options are geared towards less technical users for Options 1 and 2, and more technical users for Option 3.  
 
 First, open the Lockdrop interface site (Available June 1) See the following for descriptions of the options available there:
 
-**OPTION 1. USE METAMASK ONLINE (USER-FRIENDLIEST)**
+
+**OPTION 1. Use Metamask Online (User-Friendliest)**
 The website supports Metamask and the logic can be verified here. Additionally, for Ledger users, there is Ledger support on Metamask, an example of which can be found here.
 
-**OPTION 2. USE MYCRYPTO ONLINE (USER-FRIENDLIER)**
+
+**OPTION 2. Use MyCrypto Online (User-Friendlier)**
 Click the MyCrypto option will display some instructions for locking or signaling on the Edgeware Lockdrop contract. Additionally, the UI will display the transaction data that you will need to paste into MyCrypto interface. You can check that the calculation of the transaction data here.
+
 
 If you've opted for one of these two options, you are all set - congratulations! If you've chosen the CLI, the rest of this article is for you.
 
