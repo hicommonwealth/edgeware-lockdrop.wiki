@@ -97,6 +97,7 @@ EDGEWARE_PUBLIC_ADDRESS=5FnHAc3WEXdkkiFPciTvWnRNh5VBCaeGP8wdbtBtVM7iA4bL
 ### 2. Lock or Signal
 
 **Locking via Command Line Interface**
+
 Locking with the CLI is done with the flag -l. In order to lock successfully, you need to specify the following flags:
 
 `-l` - lock in the Edgeware Lockdrop
