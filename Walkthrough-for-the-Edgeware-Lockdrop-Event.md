@@ -14,7 +14,7 @@ Let's first create a mnemonic and keypair using the secure method described belo
 A crucial part of the Edgeware Lockdrop is having Edgeware keys to lock or signal with. Therefore, we will first describe how to create an Edgeware keypair in one of two different options:
 
 - The Polkadot UI (User-friendly)
- - OR -
+**OR **
 - Rust and the Subkey Program (Rrquires using a command line interface (CLI)
 
 ### Creating a keypair using the Polkadot UI
