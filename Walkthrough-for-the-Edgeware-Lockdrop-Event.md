@@ -10,7 +10,7 @@ To give an overview, we begin by using the Rust programming language & the Subke
 
 Let's first create a mnemonic and keypair using the secure method described below.
 
-## CREATING AN EDGEWARE KEYPAIR
+## Creating an Edgeware Keypair
 A crucial part of the Edgeware Lockdrop is having Edgeware keys to lock or signal with. Therefore, we will first describe how to create an Edgeware keypair in one of two different options.
 
 - Rust and the Subkey Program
@@ -28,7 +28,7 @@ Once both Rust and Cargo are installed, complete the following:
 
 2. Run `subkey generate` to generate an sr25519 keypair and mnemonic. The following is an example of the output of this command:
 
-````
+```
 ✗ subkey generate
 Phrase `easy real wisdom valley box century leisure bounce coconut option mushroom cycle` is account:`
   Seed: 0xa60afef8639d74d6ba7d98d7638b8d51e3cb0f6e1c4a23549727609a593abf4d
