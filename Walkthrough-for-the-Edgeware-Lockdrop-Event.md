@@ -67,12 +67,13 @@ If you've opted for one of these two options, you are all set - congratulations!
 ***
 
 
-**EXPERT: OPTION 3. USE THE EDGEWARE-LOCKDROP CLI**
+**(Expert) Option 3: Using the Edgeware-Lockdrop CLI**
 The final option you can use is our command line interface. This option should be used if you don't want to participate with a web browser. In order to use this option, you must have access to the hex-encoded private key containing the funds you want to lock or signal from.
 
 For this option, once you have the hex-encoded private keys to your ETH, follow these steps:
 
-**SETUP YOUR EXECUTION**
+### 1. Setup Your Execution
+
 Clone the repo with `https://github.com/hicommonwealth/edgeware-lockdrop`
 
 Install the `node_modules` with `yarn`
@@ -93,6 +94,8 @@ LOCKDROP_CONTRACT_ADDRESS=0xLOCKDROP
 EDGEWARE_PUBLIC_ADDRESS=5FnHAc3WEXdkkiFPciTvWnRNh5VBCaeGP8wdbtBtVM7iA4bL
 ```
 
+### 2. Lock or Signal
+
 **Locking via Command Line Interface**
 Locking with the CLI is done with the flag -l. In order to lock successfully, you need to specify the following flags:
 
@@ -102,15 +105,15 @@ Locking with the CLI is done with the flag -l. In order to lock successfully, yo
 (OPTIONAL) `—edgeAddress <address>` - the hex or Base58 encoded Edgeware public address (Include an Edgeware address if one is not provided in the `.env` file)
 (OPTIONAL) `—isValidator` - if present, indicates the intent to be a validator
 
-Examples:
+**Examples:**
 
-Locking up 1 ETH for 3 months and indicating intent to validate.
+- Locking up 1 ETH for 3 months and indicating intent to validate.
 ```node scripts/lockdrop.js -l --lockValue 1 --lockLength 3 --isValidator```
 
-Locking up 1 ETH for 3 months with no intent to validate.
+- Locking up 1 ETH for 3 months with no intent to validate.
 ```node scripts/lockdrop.js -l --lockValue 1 --lockLength 3 --isValidator```
 
-Locking up 0.025 ETH for 12 months with no intent to validate.
+- Locking up 0.025 ETH for 12 months with no intent to validate.
 ```node scripts/lockdrop.js -l --lockValue 0.025 --lockLength 12 --isValidator```
 
 **Signaling via Command Line Interface**
@@ -121,15 +124,17 @@ Signaling with the CLI is done with the flag `-s`. In order to signal successful
 `-n <nonce> `- the nonce used to create the contract from the private key in the file named .env
 (OPTIONAL) `—edgeAddress <address> `- the hex or Base58 encoded Edgeware public address (Include an Edgeware address if one is not provided in the `.env` file)
 
-Examples:
+**Examples:**
 
-Signaling with the same Ethereum address as corresponds to the local private key hex.
+- Signaling with the same Ethereum address as corresponds to the local private key hex.
 ```node scripts/lockdrop.js -s 0x2d65a140446894Ef1E71C333ecaA5BD8b5e6D568```
 
-Signaling with a contract that was created using the local private key hex.
+- Signaling with a contract that was created using the local private key hex.
 ```node scripts/lockdrop.js -s 0xc79cb8BEEdA12595Db8Afcfd558931B33d64Cdb1 -n 101```
 
 On successful locking or signaling, you should see the transaction hash printed into the shell so that you can check the existence of this transaction on Ethereum block explorers. Additionally, you can use other functions in the CLI to get information about the locks you have now created.
+
+***
 
 The full CLI option list is:
 ```
